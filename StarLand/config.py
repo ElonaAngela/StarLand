@@ -1,0 +1,14 @@
+import os
+from dotenv import load_dotenv
+load_dotenv()
+
+BOT_NAME = "StarLand"
+PREFIX = "*"
+OWNER_ID = int(os.getenv("OWNER_ID", "1156710367909650573"))
+ADMIN_ROLE_ID = int(os.getenv("ADMIN_ROLE_ID", "1586929514175537355"))
+MOD_ROLE_ID = int(os.getenv("MOD_ROLE_ID", "1586930063616516186"))
+GUILD_ID = int(os.getenv("GUILD_ID", "1564640131732738179"))
+DEFAULT_VOICE_TRIGGER_ID = int(os.getenv("VOICE_TRIGGER_ID", "1586935358208348322"))
+PURPLE = 0x9B7EDE
+LAVENDER = 0xC8B6FF
+DARK_PURPLE = 0x49306B
